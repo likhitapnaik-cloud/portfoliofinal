@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+body{margin:0;background:#e9eef5;color:#1c2333;font:15px/1.5 Arial,Helvetica,sans-serif}
+nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center;padding:12px 24px;background:#14213d}
+nav a{color:#fff;text-decoration:none}nav a.on{border-bottom:2px solid #fca311}
+.btn{display:inline-block;padding:9px 16px;border-radius:6px;background:#fca311;color:#14213d;font-weight:bold;text-decoration:none}
+nav .btn{margin-left:auto;color:#14213d}
+main{max-width:850px;margin:28px auto;padding:40px;background:#fff}
+header,.hero{display:flex;justify-content:space-between;align-items:center;gap:24px}.hero{justify-content:flex-start}
+header{border-bottom:4px solid #14213d;padding-bottom:12px}header p{margin:2px 0}
+h1{margin:0;font-size:32px;color:#14213d}.role{font-weight:bold}
+.photo{width:110px;height:140px;object-fit:cover;border:1px solid #bbb}.hero .photo{width:170px;height:215px}
+h2{font-size:17px;color:#14213d;border-bottom:1px solid #9aa8c0;margin:18px 0 8px}
+p,ul{margin:6px 0}ul{padding-left:18px}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #c5cddb;padding:5px 9px;text-align:left}
+.details th{width:35%}.blank{display:inline-block;width:80%;border-bottom:1px solid #777;height:1em}
+.projects{display:flex;gap:16px;align-items:stretch}
+.box{flex:1;padding:14px;border:2px solid #2a6fdb;border-radius:10px;background:#eef4ff;transition:transform .3s,background-color .3s,color .3s;animation:slide .8s ease both}
+.box:nth-child(2){border-color:#0f9d77;background:#eafaf4;animation-delay:.25s}
+.box h3{margin:0;font-size:15px}.stack{font-style:italic}
+.box:hover,.box:focus{background:#2a6fdb;color:#fff;transform:translateY(-8px)}
+.box:nth-child(2):hover,.box:nth-child(2):focus{background:#0b7a5c}
+@keyframes slide{from{opacity:0;translate:-60px 0}to{opacity:1;translate:0 0}}
+.sign{display:flex;justify-content:space-between;align-items:flex-end;margin-top:20px;break-inside:avoid}
+.who{text-align:center}.who img{width:130px}.who p{margin:2px 0}
+@media(max-width:600px){main{margin:0;padding:18px}.projects,.hero{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.box{animation:none;transition:none}}
+@media print{nav{display:none}body{background:#fff;font-size:11.5px;line-height:1.38}.photo{width:88px;height:112px}h1{font-size:25px}th,td{padding:3px 8px}main{margin:0;padding:0;max-width:none}.box{animation:none}h2{margin:8px 0 4px;font-size:14px}p,ul{margin:3px 0}.box{padding:8px}.sign{margin-top:8px}.who img{width:85px}}
